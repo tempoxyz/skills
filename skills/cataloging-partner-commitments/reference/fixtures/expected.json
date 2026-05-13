@@ -1,0 +1,170 @@
+[
+  {
+    "partner": "Acme Corp",
+    "contract_file": "2025-08-01 - Acme - Design Partner Agreement.pdf",
+    "contract_date": "2025-08-01",
+    "commitments": [
+      {
+        "category": "Exclusivity",
+        "materiality": "high",
+        "summary": "Tempo will not contract with any other top-5 BNPL provider in North America for 12 months.",
+        "raw_quote": "Tempo shall not enter into a similar agreement with any other top-5 buy-now-pay-later provider in North America for a period of 12 months from the Effective Date.",
+        "page_ref": "1",
+        "expiry_date": "2026-08-01",
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Gas sponsorship",
+        "materiality": "high",
+        "summary": "Tempo will sponsor Acme user-transaction gas up to $250k per quarter.",
+        "raw_quote": "Tempo shall sponsor gas fees for User Transactions originating from Acme's wallet, capped at $250,000 per calendar quarter.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": 250000,
+        "notes": null
+      },
+      {
+        "category": "MFN",
+        "materiality": "high",
+        "summary": "Acme's transaction fee will always be at most the lowest fee given to any same-vertical partner.",
+        "raw_quote": "Acme's transaction fee shall at all times be no greater than the lowest transaction fee offered to any other partner in the same vertical.",
+        "page_ref": "2",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Marketing",
+        "materiality": "med",
+        "summary": "Tempo will issue a joint press release within 14 days of effective date.",
+        "raw_quote": "The parties shall issue a joint press release announcing the partnership within 14 days of the Effective Date.",
+        "page_ref": "2",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Termination",
+        "materiality": "low",
+        "summary": "Either party may terminate on 90 days' written notice.",
+        "raw_quote": "Either party may terminate this Agreement upon 90 days' written notice to the other party.",
+        "page_ref": "2",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "partner": "Globex Inc",
+    "contract_file": "2025-09-15 - Globex - Infrastructure Partner Agreement.pdf",
+    "contract_date": "2025-09-15",
+    "commitments": [
+      {
+        "category": "Validator seat",
+        "materiality": "high",
+        "summary": "If Tempo grants a validator seat to any other top-tier exchange, Globex gets one on equivalent terms within 30 days.",
+        "raw_quote": "If Tempo grants a validator seat to any other top-tier digital asset exchange, Globex shall receive a validator seat on equivalent terms within 30 days.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Advance notice",
+        "materiality": "med",
+        "summary": "Tempo will give Globex 60 days' notice of any consensus-layer breaking change affecting their integration.",
+        "raw_quote": "Tempo shall provide Globex with no less than 60 days' written notice of any breaking change to the consensus layer that would impact Globex's integration.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "SLA / uptime",
+        "materiality": "med",
+        "summary": "Tempo will maintain 99.95% monthly uptime with 5%-of-fee credit per 0.1% missed.",
+        "raw_quote": "Tempo shall maintain 99.95% monthly uptime; failure to meet this threshold entitles Globex to a service credit equal to 5% of the monthly fee per 0.1% of missed uptime.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Data / reporting",
+        "materiality": "low",
+        "summary": "Tempo will provide monthly transaction-volume reports by counterparty type.",
+        "raw_quote": "Tempo shall provide Globex with monthly transaction volume reports broken down by counterparty type.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "partner": "Initech LLC",
+    "contract_file": "2025-10-10 - Initech - Launch Partner Agreement.pdf",
+    "contract_date": "2025-10-10",
+    "commitments": [
+      {
+        "category": "Pricing / fee",
+        "materiality": "med",
+        "summary": "Initech gets a 25% discount on standard transaction fees for 24 months.",
+        "raw_quote": "Initech shall receive a 25% discount on standard transaction fees for the first 24 months following the Effective Date.",
+        "page_ref": "1",
+        "expiry_date": "2027-10-10",
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Roadmap / feature",
+        "materiality": "high",
+        "summary": "Tempo will deliver native USDC bridging by June 30, 2026, or Initech may terminate.",
+        "raw_quote": "Tempo shall deliver native USDC bridging functionality by June 30, 2026, failing which Initech may terminate this Agreement without penalty.",
+        "page_ref": "1",
+        "expiry_date": "2026-06-30",
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Marketing",
+        "materiality": "med",
+        "summary": "Tempo will feature Initech in at least two conference keynotes in 2026.",
+        "raw_quote": "Tempo shall feature Initech in at least two (2) conference keynote announcements during calendar year 2026.",
+        "page_ref": "1",
+        "expiry_date": "2026-12-31",
+        "dollar_cap": null,
+        "notes": null
+      }
+    ]
+  },
+  {
+    "partner": "Hooli",
+    "contract_file": "2025-11-05 - Hooli - Letter of Intent.pdf",
+    "contract_date": "2025-11-05",
+    "commitments": [
+      {
+        "category": "Data / reporting",
+        "materiality": "low",
+        "summary": "Tempo will provide weekly status updates on integration progress.",
+        "raw_quote": "Tempo shall provide Hooli with weekly status updates on integration progress.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      },
+      {
+        "category": "Termination",
+        "materiality": "low",
+        "summary": "Either party may terminate this LOI at any time on written notice.",
+        "raw_quote": "Either party may terminate this LOI at any time upon written notice.",
+        "page_ref": "1",
+        "expiry_date": null,
+        "dollar_cap": null,
+        "notes": null
+      }
+    ]
+  }
+]

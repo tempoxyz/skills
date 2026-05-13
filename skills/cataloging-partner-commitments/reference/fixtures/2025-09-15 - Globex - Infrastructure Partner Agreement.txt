@@ -1,0 +1,17 @@
+[page 1]
+Infrastructure Partner Agreement: Tempo and Globex
+ Inc
+1. Effective Date
+This Agreement is effective as of September 15, 2025.
+2. Validator Seat
+If Tempo grants a validator seat to any other top-tier digital asset exchange, Globex shall receive a
+validator seat on equivalent terms within 30 days.
+3. Advance Notice
+Tempo shall provide Globex with no less than 60 days' written notice of any breaking change to the
+consensus layer that would impact Globex's integration.
+4. SLA
+Tempo shall maintain 99.95% monthly uptime; failure to meet this threshold entitles Globex to a service
+credit equal to 5% of the monthly fee per 0.1% of missed uptime.
+5. Reporting
+Tempo shall provide Globex with monthly transaction volume reports broken down by counterparty
+type.

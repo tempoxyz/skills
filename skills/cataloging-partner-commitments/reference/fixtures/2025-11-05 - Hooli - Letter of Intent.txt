@@ -1,0 +1,8 @@
+[page 1]
+Letter of Intent: Tempo and Hooli
+1. Purpose
+This non-binding Letter of Intent outlines the parties' intent to enter into a Design Partner Agreement.
+2. Reporting
+Tempo shall provide Hooli with weekly status updates on integration progress.
+3. Termination
+Either party may terminate this LOI at any time upon written notice.

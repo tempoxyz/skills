@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PartnerCommitmentExtraction",
+  "type": "object",
+  "required": ["partner", "contract_file", "commitments"],
+  "properties": {
+    "partner": {
+      "type": "string",
+      "description": "Counterparty name as it appears on the contract (e.g. 'Klarna')."
+    },
+    "contract_file": {
+      "type": "string",
+      "description": "Source PDF filename, e.g. '2025-11-20 - Klarna - Design Partner Agreement.pdf'."
+    },
+    "contract_date": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "Effective date of the contract in ISO format, or null if not stated."
+    },
+    "commitments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["direction", "category", "materiality", "summary", "raw_quote"],
+        "properties": {
+          "direction": {
+            "type": "string",
+            "enum": ["tempo_to_partner", "partner_to_tempo", "mutual"],
+            "description": "Who is making the commitment. 'tempo_to_partner' = Tempo's obligation. 'partner_to_tempo' = Partner's obligation. 'mutual' = both parties make the same/parallel commitment."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "Exclusivity",
+              "Gas sponsorship",
+              "Validator seat",
+              "Advance notice",
+              "MFN",
+              "Marketing",
+              "SLA / uptime",
+              "Pricing / fee",
+              "Roadmap / feature",
+              "Data / reporting",
+              "Termination",
+              "Other"
+            ]
+          },
+          "materiality": {
+            "type": "string",
+            "enum": ["high", "med", "low"]
+          },
+          "summary": {
+            "type": "string",
+            "description": "One-sentence plain-English description of the commitment, framed from the perspective of the committing party (e.g. 'Tempo will...' or 'Klarna will...')."
+          },
+          "raw_quote": {
+            "type": "string",
+            "description": "Verbatim contract text supporting the commitment. Trim to the relevant sentence(s)."
+          },
+          "page_ref": {
+            "type": ["string", "null"],
+            "description": "Page number(s) in source PDF, e.g. '3' or '3-4'."
+          },
+          "expiry_date": {
+            "type": ["string", "null"],
+            "format": "date",
+            "description": "When the commitment expires, ISO format, or null if perpetual / unspecified."
+          },
+          "dollar_cap": {
+            "type": ["number", "null"],
+            "description": "Numeric USD cap if specified, else null."
+          },
+          "notes": {
+            "type": ["string", "null"],
+            "description": "Free text. Required if category is 'Other'."
+          }
+        }
+      }
+    }
+  }
+}

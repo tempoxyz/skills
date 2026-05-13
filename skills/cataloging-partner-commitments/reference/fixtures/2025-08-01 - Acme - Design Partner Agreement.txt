@@ -1,0 +1,20 @@
+[page 1]
+Design Partner Agreement: Tempo and Acme Corp
+1. Effective Date
+This Agreement is effective as of August 1, 2025 (the "Effective Date").
+2. Exclusivity
+Tempo shall not enter into a similar agreement with any other top-5 buy-now-pay-later provider in North
+America for a period of 12 months from the Effective Date.
+3. Gas Sponsorship
+Tempo shall sponsor gas fees for User Transactions originating from Acme's wallet, capped at
+$250,000 per calendar quarter.
+4. MFN [NEWPAGE]
+Acme's transaction fee shall at all times be no greater than the lowest transaction fee offered to any
+other partner in the same vertical.
+
+[page 2]
+5. Marketing
+The parties shall issue a joint press release announcing the partnership within 14 days of the Effective
+Date.
+6. Termination
+Either party may terminate this Agreement upon 90 days' written notice to the other party.

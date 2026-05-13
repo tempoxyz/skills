@@ -1,0 +1,13 @@
+[page 1]
+Launch Partner Agreement: Tempo and Initech LLC
+1. Effective Date
+This Agreement is effective as of October 10, 2025.
+2. Pricing
+Initech shall receive a 25% discount on standard transaction fees for the first 24 months following the
+Effective Date.
+3. Roadmap Commitment
+Tempo shall deliver native USDC bridging functionality by June 30, 2026, failing which Initech may
+terminate this Agreement without penalty.
+4. Co-Marketing
+Tempo shall feature Initech in at least two (2) conference keynote announcements during calendar year
+2026.

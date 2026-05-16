@@ -8,27 +8,21 @@ Skills follow the [Agent Skills](https://agentskills.io) format.
 
 ### tempo
 
-Build applications on the Tempo network with access to documentation and source code via MCP.
+Agent-first CLI for discovering services and calling HTTP endpoints with automatic payment handling.
 
 **Use when:**
 
-- Working with Tempo transactions or TIP-20 tokens
-- Integrating stablecoins or payments
+- Calling APIs or making HTTP requests with automatic payments
+- Discovering available services and endpoints
+- Working with Tempo wallet, service discovery, or paid APIs
 - Building on the Tempo protocol
-- Exploring Tempo source code
 
 **Features:**
 
-- Search and read Tempo documentation
-- Browse source code for [`tempoxyz/tempo`](https://github.com/tempoxyz/tempo) (Rust node) and [`tempoxyz/tempo-ts`](https://github.com/tempoxyz/tempo-ts) (TypeScript SDK + Examples)
-- Access related libraries: [Viem](https://viem.sh/tempo), [Wagmi](https://wagmi.sh/tempo), [Reth](https://github.com/paradigmxyz/reth), [Foundry](https://github.com/foundry-rs/foundry)
-
-**Categories covered:**
-
-- Transactions & accounts
-- TIP-20 stablecoins
-- Fee sponsorship
-- Protocol integration
+- Install and manage the Tempo CLI (`tempo wallet`, `tempo request`)
+- Discover services via `tempo wallet -t services --search <query>`
+- Make paid API requests with automatic payment handling
+- Manage wallet balance and funding
 
 ## Installation
 
@@ -63,13 +57,13 @@ Skills are automatically available once installed. The agent will use them when 
 **Examples:**
 
 ```
-How do I create a TIP-20 stablecoin?
+Set up Tempo and show me available AI services
 ```
 ```
-Show me how fee sponsorship works in Viem
+Search for image generation services and generate a logo
 ```
 ```
-Search the Tempo source for transaction validation
+Check my Tempo wallet balance
 ```
 
 ## Skill Structure
@@ -77,7 +71,7 @@ Search the Tempo source for transaction validation
 Each skill contains:
 
 - `SKILL.md` - Instructions for the agent
-- `mcp.json` - MCP server configuration (optional)
+- `mcp.json` - MCP server configuration (optional, not used by tempo skill)
 
 ## License
 
